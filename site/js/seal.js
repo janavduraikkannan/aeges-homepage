@@ -1,5 +1,5 @@
 const timers = new WeakMap();
-const DURATION = 700;
+export const DURATION = 700;
 
 export function strike(button) {
   clearTimeout(timers.get(button));

@@ -73,7 +73,7 @@ for (const size of [{ width: 844, height: 390 }, { width: 1280, height: 420 }, {
   test(`no chip sits on another at ${size.width}x${size.height}`, async ({ page }) => {
     await page.setViewportSize(size);
     await ready(page);
-    const boxes = await page.locator('nav .chip').evaluateAll((l) => l.map((c) => ({ n: c.getAttribute('href') || 'signin', ...c.getBoundingClientRect().toJSON() })));
+    const boxes = await page.locator('nav .chip').evaluateAll((l) => l.map((c) => ({ n: c.getAttribute('href'), ...c.getBoundingClientRect().toJSON() })));
     const bad = [];
     boxes.forEach((a, i) => { if (a.top < 0 || a.bottom > size.height) bad.push(`${a.n} off screen`); for (const b of boxes.slice(i + 1)) if (a.left < b.right && a.right > b.left && a.top < b.bottom - 0.5 && a.bottom > b.top + 0.5) bad.push(`${a.n} on ${b.n}`); });
     expect(bad).toEqual([]);

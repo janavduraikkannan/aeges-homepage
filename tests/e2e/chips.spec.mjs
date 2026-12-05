@@ -24,27 +24,27 @@ test('a chapter chip brings its heading into view and becomes current', async ({
   await expect(page.locator('.chip[aria-current]')).toHaveCount(1);
 });
 
-test('Sign up / Log in strikes and goes nowhere', async ({ page }) => {
-  await page.goto('/');
-  const button = page.locator('.chips .signin');
-  await expect(button).toHaveText('Sign up / Log in');
-  const url = page.url();
-  await button.click();
-  await expect(button).toHaveAttribute('data-striking', /.*/);
-  await expect(button).not.toHaveAttribute('data-striking', /.*/, { timeout: 1000 });
-  await button.press('Enter');
-  await expect(button).toHaveAttribute('data-striking', /.*/);
-  for (let i = 0; i < 5; i++) await button.click();
-  await expect(page.locator('.burst')).toHaveCount(1);
-  await expect(page.locator('.burst')).toHaveCount(0, { timeout: 1500 });
-  expect(page.url()).toBe(url);
+test('both Sign up / Log in buttons lead to the app', async ({ page }) => {
+  await page.route('https://app.tryaeges.com/**', (route) => route.fulfill({ contentType: 'text/html', body: 'app' }));
+  for (const selector of ['.chips .signin', '#finale .seal']) {
+    await page.goto('/');
+    const link = page.locator(selector);
+    await expect(link).toHaveText('Sign up / Log in');
+    await expect(link).toHaveAttribute('href', 'https://app.tryaeges.com/');
+    await link.click();
+    await expect(page).toHaveURL('https://app.tryaeges.com/');
+  }
 });
 
-test('the large finale button strikes too', async ({ page }) => {
+test('the burst plays out before the page leaves for the app', async ({ page }) => {
+  let asked = 0;
+  await page.route('https://app.tryaeges.com/**', (route) => { asked ||= Date.now(); return route.fulfill({ contentType: 'text/html', body: 'app' }); });
   await page.goto('/');
-  const button = page.locator('#finale .seal');
-  await button.click();
-  await expect(button).toHaveAttribute('data-striking', /.*/);
+  const clicked = Date.now();
+  await page.locator('.chips .signin').click({ noWaitAfter: true });
+  await expect(page.locator('.burst')).toHaveCount(1);
+  await expect(page).toHaveURL('https://app.tryaeges.com/');
+  expect(asked - clicked).toBeGreaterThanOrEqual(650);
 });
 
 test('the keyboard reaches every chip and shows where it is', async ({ page, browserName }) => {
@@ -53,7 +53,7 @@ test('the keyboard reaches every chip and shows where it is', async ({ page, bro
   const seen = new Set();
   for (let i = 0; i < 8; i++) {
     await page.keyboard.press(tab);
-    const f = await page.evaluate(() => { const el = document.activeElement, s = getComputedStyle(el); return { chip: el.classList.contains('chip'), name: el.getAttribute('href') || 'signin', style: s.outlineStyle, offset: parseFloat(s.outlineOffset) }; });
+    const f = await page.evaluate(() => { const el = document.activeElement, s = getComputedStyle(el); return { chip: el.classList.contains('chip'), name: el.getAttribute('href'), style: s.outlineStyle, offset: parseFloat(s.outlineOffset) }; });
     expect(f.chip).toBe(true);
     expect(f.style).not.toBe('none');
     expect(f.offset).toBeLessThan(0);

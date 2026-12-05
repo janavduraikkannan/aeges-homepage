@@ -1,11 +1,21 @@
 import { applySquircle } from './squircle.js';
-import { strike } from './seal.js';
+import { strike, DURATION } from './seal.js';
 
 export function initNav({ jumpTo, onActive }) {
   const chips = [...document.querySelectorAll('.chips .chip')];
   for (const chip of chips) applySquircle(chip, 18);
   for (const seal of document.querySelectorAll('.seal')) applySquircle(seal, 26);
-  for (const button of document.querySelectorAll('.signin, .seal')) button.addEventListener('click', () => strike(button));
+  let leaving;
+  for (const link of document.querySelectorAll('.signin, .seal')) {
+    link.addEventListener('click', (event) => {
+      strike(link);
+      // A modified click opens elsewhere and leaves this page, and its burst, in place.
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      clearTimeout(leaving);
+      leaving = setTimeout(() => location.assign(link.href), DURATION);
+    });
+  }
   for (const link of document.querySelectorAll('.chips a[href^="#"]')) {
     link.addEventListener('click', (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return;
