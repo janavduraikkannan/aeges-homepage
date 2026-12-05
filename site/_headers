@@ -1,0 +1,3 @@
+# no-transform keeps Cloudflare from adding its analytics script to the page: no tracking, no outside requests.
+/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
