@@ -36,15 +36,24 @@ test('both Sign up / Log in buttons lead to the app', async ({ page }) => {
   }
 });
 
-test('the burst plays out before the page leaves for the app', async ({ page }) => {
-  let asked = 0;
-  await page.route('https://app.tryaeges.com/**', (route) => { asked ||= Date.now(); return route.fulfill({ contentType: 'text/html', body: 'app' }); });
+test('the page leaves while the burst is still showing', async ({ page }) => {
+  await page.route('**/departed', (route) => route.fulfill({ contentType: 'text/html', body: 'departed' }));
   await page.goto('/');
-  const clicked = Date.now();
-  await page.locator('.chips .signin').click({ noWaitAfter: true });
-  await expect(page.locator('.burst')).toHaveCount(1);
-  await expect(page).toHaveURL('https://app.tryaeges.com/');
-  expect(asked - clicked).toBeGreaterThanOrEqual(650);
+  await page.evaluate(() => {
+    document.querySelector('.chips .signin').href = '/departed'; // same origin, so the note below survives the trip
+    let clicked;
+    addEventListener('click', () => { clicked = performance.now(); }, true);
+    addEventListener('pagehide', () => {
+      const burst = document.querySelector('.burst');
+      sessionStorage.setItem('leaving', JSON.stringify({ after: performance.now() - clicked, opacity: burst ? Number(getComputedStyle(burst).opacity) : 0 }));
+    });
+  });
+  await page.locator('.chips .signin').click();
+  await expect(page).toHaveURL(/\/departed$/);
+  const seen = JSON.parse(await page.evaluate(() => sessionStorage.getItem('leaving')));
+  expect(seen.after).toBeGreaterThanOrEqual(100);
+  expect(seen.after).toBeLessThan(500);
+  expect(seen.opacity).toBeGreaterThan(0.05);
 });
 
 test('the keyboard reaches every chip and shows where it is', async ({ page, browserName }) => {

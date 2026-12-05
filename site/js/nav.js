@@ -1,5 +1,7 @@
 import { applySquircle } from './squircle.js';
-import { strike, DURATION } from './seal.js';
+import { strike } from './seal.js';
+
+const LEAVE_AFTER = 150; // long enough to see the burst open, well before it fades out
 
 export function initNav({ jumpTo, onActive }) {
   const chips = [...document.querySelectorAll('.chips .chip')];
@@ -13,7 +15,7 @@ export function initNav({ jumpTo, onActive }) {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       clearTimeout(leaving);
-      leaving = setTimeout(() => location.assign(link.href), DURATION);
+      leaving = setTimeout(() => location.assign(link.href), LEAVE_AFTER);
     });
   }
   for (const link of document.querySelectorAll('.chips a[href^="#"]')) {
