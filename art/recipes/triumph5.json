@@ -1,0 +1,20 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0.615,
+   0.076,
+   0.975,
+   0.52
+  ]
+ },
+ {
+  "op": "export",
+  "name": "triumph-caesar",
+  "widths": [
+   800,
+   1400
+  ],
+  "quality": 82
+ }
+]

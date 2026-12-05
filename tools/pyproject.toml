@@ -1,0 +1,5 @@
+[project]
+name = "aeges-art-tools"
+version = "0.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["pillow>=11", "numpy>=2", "rembg[cpu]>=2.0.60"]

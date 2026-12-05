@@ -1,0 +1,26 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0.205,
+   0.075,
+   0.972,
+   0.915
+  ]
+ },
+ {
+  "op": "tone",
+  "preset": "silver",
+  "black": 0.1,
+  "white": 0.9
+ },
+ {
+  "op": "export",
+  "name": "garland",
+  "widths": [
+   900,
+   1800
+  ],
+  "quality": 82
+ }
+]

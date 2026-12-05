@@ -1,0 +1,15 @@
+# Third-party references: not owned, never commit
+/Hermes Reference.html
+/reference2.mp4
+
+# macOS
+.DS_Store
+
+# Build
+node_modules/
+art/source/
+art/preview/
+.venv/
+tools/.venv/
+__pycache__/
+test-results/

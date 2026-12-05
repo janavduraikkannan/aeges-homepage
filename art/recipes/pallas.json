@@ -1,0 +1,178 @@
+[
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.257,
+  "y": 0.2175,
+  "scale": 0.04,
+  "rotate": -15,
+  "flip": false,
+  "tone": {
+   "preset": "sepia",
+   "white": 0.72
+  }
+ },
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.658,
+  "y": 0.8365,
+  "scale": 0.04,
+  "rotate": 10,
+  "flip": true,
+  "tone": {
+   "preset": "sepia",
+   "white": 0.72
+  }
+ },
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.6255,
+  "y": 0.841,
+  "scale": 0.019,
+  "rotate": 25,
+  "flip": false,
+  "tone": {
+   "preset": "sepia",
+   "white": 0.9
+  }
+ },
+ {
+  "op": "branch",
+  "ops": [
+   {
+    "op": "crop",
+    "box": [
+     0.668,
+     0.462,
+     0.862,
+     0.642
+    ]
+   },
+   {
+    "op": "mask",
+    "shape": "ellipse",
+    "box": [
+     0.02,
+     0.02,
+     0.98,
+     0.98
+    ],
+    "feather": 0.03
+   },
+   {
+    "op": "tone",
+    "preset": "silver",
+    "black": 0.12,
+    "white": 0.92
+   },
+   {
+    "op": "export",
+    "name": "pallas-medusa",
+    "widths": [
+     560
+    ],
+    "quality": 82
+   }
+  ]
+ },
+ {
+  "op": "branch",
+  "ops": [
+   {
+    "op": "crop",
+    "box": [
+     0.842,
+     0.372,
+     0.948,
+     0.505
+    ]
+   },
+   {
+    "op": "mask",
+    "shape": "ellipse",
+    "box": [
+     0.02,
+     0.02,
+     0.98,
+     0.98
+    ],
+    "feather": 0.06
+   },
+   {
+    "op": "tone",
+    "preset": "silver",
+    "black": 0.12,
+    "white": 0.92
+   },
+   {
+    "op": "export",
+    "name": "pallas-owl",
+    "widths": [
+     320
+    ],
+    "quality": 82
+   }
+  ]
+ },
+ {
+  "op": "branch",
+  "ops": [
+   {
+    "op": "mask",
+    "shape": "ellipse",
+    "box": [
+     0.05,
+     0.032,
+     0.893,
+     0.936
+    ],
+    "feather": 0.002
+   },
+   {
+    "op": "crop",
+    "box": [
+     0.045,
+     0.028,
+     0.898,
+     0.94
+    ]
+   },
+   {
+    "op": "tone",
+    "preset": "silver",
+    "black": 0.1,
+    "white": 0.93
+   },
+   {
+    "op": "export",
+    "name": "pallas-oval",
+    "widths": [
+     900,
+     1500,
+     2400
+    ],
+    "quality": 76
+   }
+  ]
+ },
+ {
+  "op": "crop",
+  "box": [
+   0.008,
+   0.008,
+   0.988,
+   0.99
+  ]
+ },
+ {
+  "op": "export",
+  "name": "pallas-plate",
+  "widths": [
+   900,
+   1600
+  ],
+  "quality": 82
+ }
+]

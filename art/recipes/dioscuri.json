@@ -1,0 +1,51 @@
+[
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.3052,
+  "y": 0.364,
+  "scale": 0.032,
+  "rotate": 8,
+  "flip": false,
+  "tone": {
+   "preset": "silver",
+   "white": 0.8
+  }
+ },
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.6425,
+  "y": 0.369,
+  "scale": 0.032,
+  "rotate": -8,
+  "flip": true,
+  "tone": {
+   "preset": "silver",
+   "white": 0.8
+  }
+ },
+ {
+  "op": "crop",
+  "box": [
+   0.205,
+   0.175,
+   0.766,
+   0.545
+  ]
+ },
+ {
+  "op": "tone",
+  "preset": "sepia",
+  "white": 0.93
+ },
+ {
+  "op": "export",
+  "name": "dioscuri",
+  "widths": [
+   900,
+   1700
+  ],
+  "quality": 82
+ }
+]

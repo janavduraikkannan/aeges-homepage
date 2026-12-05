@@ -1,0 +1,18 @@
+#aegis .stage { isolation: isolate; justify-items: stretch; background: radial-gradient(80% 90% at 78% 50%, #3d0f0c, #160706 55%, #050303); }
+.floor { position: absolute; z-index: -1; right: -22%; top: -30%; width: 90%; height: 160%; object-fit: cover; opacity: 0.17; mask: radial-gradient(closest-side, #000 40%, transparent); }
+.guard { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.guard .plate p { font-size: 0.93em; line-height: 1.38; }
+#aegis .guard .plate { background: rgb(14 5 4 / 0.9); }
+.gorgon { display: grid; justify-self: center; width: min(100%, 34rem); aspect-ratio: 1; }
+.gorgon img { grid-area: 1 / 1; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 26px 40px rgb(0 0 0 / 0.75)); }
+.gorgon .shield { opacity: 0; }
+/* Without scroll-driven motion the two Medusas sit one above the other. */
+html:not([data-mode="full"]) .gorgon, html[data-mode="full"] #aegis[data-flow] .gorgon { aspect-ratio: auto; gap: 1rem; }
+html:not([data-mode="full"]) .gorgon img, html[data-mode="full"] #aegis[data-flow] .gorgon img { grid-area: auto; height: auto; opacity: 1; }
+@media (min-width: 1100px) and (min-height: 620px) {
+  html[data-mode="full"] #aegis .stage { min-height: 100svh; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); grid-template-rows: auto auto auto; align-content: center; column-gap: 2.2rem; row-gap: clamp(0.7rem, 2.2svh, 1.4rem); padding-block: clamp(4.6rem, 9svh, 6rem) 1.4rem; padding-right: 2.5rem; }
+  html[data-mode="full"] #aegis :is(.head, .guard, .note) { grid-column: 1; }
+  html[data-mode="full"] .guard { grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+  html[data-mode="full"] #aegis .guard .plate { padding-block: min(1rem, 1.6svh); gap: 0.3rem; }
+  html[data-mode="full"] .gorgon { grid-column: 2; grid-row: 1 / 4; align-self: center; width: min(100%, 100svh - 10rem); position: relative; z-index: 2; }
+}

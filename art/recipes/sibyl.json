@@ -1,0 +1,46 @@
+[
+ {
+  "op": "branch",
+  "ops": [
+   {
+    "op": "cutout"
+   },
+   {
+    "op": "crop",
+    "box": [
+     0,
+     0.2,
+     1,
+     1
+    ]
+   },
+   {
+    "op": "export",
+    "name": "sibyl-cutout",
+    "widths": [
+     800,
+     1400
+    ],
+    "quality": 82
+   }
+  ]
+ },
+ {
+  "op": "crop",
+  "box": [
+   0.012,
+   0.01,
+   0.988,
+   0.99
+  ]
+ },
+ {
+  "op": "export",
+  "name": "sibyl",
+  "widths": [
+   900,
+   1500
+  ],
+  "quality": 82
+ }
+]

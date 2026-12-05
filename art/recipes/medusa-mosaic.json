@@ -1,0 +1,45 @@
+[
+ {
+  "op": "branch",
+  "ops": [
+   {
+    "op": "crop",
+    "box": [
+     0.071,
+     0.125,
+     0.916,
+     0.844
+    ]
+   },
+   {
+    "op": "mask",
+    "shape": "ellipse",
+    "box": [
+     0.005,
+     0.005,
+     0.995,
+     0.995
+    ],
+    "feather": 0.002
+   },
+   {
+    "op": "export",
+    "name": "medusa-roundel",
+    "widths": [
+     800,
+     1600
+    ],
+    "quality": 82
+   }
+  ]
+ },
+ {
+  "op": "export",
+  "name": "medusa-mosaic",
+  "widths": [
+   900,
+   1800
+  ],
+  "quality": 82
+ }
+]

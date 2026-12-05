@@ -1,0 +1,26 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0.187,
+   0.083,
+   0.857,
+   0.902
+  ]
+ },
+ {
+  "op": "tone",
+  "preset": "silver",
+  "black": 0.12,
+  "white": 0.9
+ },
+ {
+  "op": "export",
+  "name": "arithmetic",
+  "widths": [
+   420,
+   840
+  ],
+  "quality": 82
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "op": "export",
+  "name": "panini",
+  "widths": [
+   900,
+   1600
+  ],
+  "quality": 82
+ }
+]

@@ -1,0 +1,588 @@
+[
+  {
+    "id": "pallas",
+    "title": "Pallas (Minerva)",
+    "artist": "Jan Saenredam, after Hendrik Goltzius",
+    "date": "1596",
+    "institution": "National Gallery of Art, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jan_Pietersz_Saenredam,_after_Hendrik_Goltzius,_Pallas_(Minerva),_1596,_NGA_131894.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Jan_Pietersz_Saenredam%2C_after_Hendrik_Goltzius%2C_Pallas_%28Minerva%29%2C_1596%2C_NGA_131894.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "opening",
+    "nudity": "covered",
+    "gore": "classical",
+    "edits": [
+      "covered uncovered or lightly drawn figures in the background vignettes with fig leaves",
+      "cropped, toned silver, detail crops"
+    ],
+    "outputs": [
+      "pallas-medusa-560.webp",
+      "pallas-owl-315.webp",
+      "pallas-oval-900.webp",
+      "pallas-oval-1500.webp",
+      "pallas-oval-2400.webp",
+      "pallas-plate-900.webp",
+      "pallas-plate-1600.webp"
+    ],
+    "alt": "Engraving of Minerva in a plumed helmet, seated on clouds with her Medusa shield and owl"
+  },
+  {
+    "id": "pantheon",
+    "title": "Interior of the Pantheon",
+    "artist": "Giovanni Battista Piranesi",
+    "date": "c. 1768",
+    "institution": "Etching, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piranesi-17005.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Piranesi-17005.jpg/3840px-Piranesi-17005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "PD",
+    "chapter": "tabularium",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "cropped and toned"
+    ],
+    "outputs": [
+      "pantheon-1000.webp",
+      "pantheon-2200.webp"
+    ],
+    "alt": "Etching looking between columns into the Pantheon"
+  },
+  {
+    "id": "carceri",
+    "title": "The Round Tower, from Imaginary Prisons",
+    "artist": "Giovanni Battista Piranesi",
+    "date": "1749–61",
+    "institution": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Round_Tower,_from_%27Carceri_d%27invenzione%27_(Imaginary_Prisons)_MET_DP828191.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/The_Round_Tower%2C_from_%27Carceri_d%27invenzione%27_%28Imaginary_Prisons%29_MET_DP828191.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "tabularium",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "cropped and toned"
+    ],
+    "outputs": [
+      "carceri-900.webp",
+      "carceri-1700.webp"
+    ],
+    "alt": "Etching of vast stairs and arches around a round tower"
+  },
+  {
+    "id": "victory",
+    "title": "Relief of a winged Victory writing on a shield, pedestal of Trajan’s Column",
+    "artist": "Giovanni Battista Piranesi",
+    "date": "1774",
+    "institution": "Etching, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piranesi-14025.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Piranesi-14025.jpg/3840px-Piranesi-14025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "PD",
+    "chapter": "cursus",
+    "nudity": "covered",
+    "gore": "none",
+    "edits": [
+      "covered the bare side of the figure with a small fig leaf",
+      "cropped, toned"
+    ],
+    "outputs": [
+      "victory-1000.webp",
+      "victory-1800.webp"
+    ],
+    "alt": "Etching of a winged Victory writing on a shield among trophies"
+  },
+  {
+    "id": "medusa-mosaic",
+    "title": "Mosaic floor with head of Medusa",
+    "artist": "Roman",
+    "date": "c. 115–150 CE",
+    "institution": "J. Paul Getty Museum",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosaic_floor_with_head_of_Medusa,_center_face_-_Getty_Museum_(71.AH.110).jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Mosaic_floor_with_head_of_Medusa%2C_center_face_-_Getty_Museum_%2871.AH.110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "aegis",
+    "nudity": "none",
+    "gore": "classical",
+    "edits": [
+      "cropped; roundel detail"
+    ],
+    "outputs": [
+      "medusa-roundel-800.webp",
+      "medusa-roundel-1600.webp",
+      "medusa-mosaic-900.webp",
+      "medusa-mosaic-1800.webp"
+    ],
+    "alt": "Roman mosaic of the head of Medusa inside a spinning pattern"
+  },
+  {
+    "id": "caravaggio",
+    "title": "Medusa",
+    "artist": "Michelangelo Merisi da Caravaggio",
+    "date": "c. 1597",
+    "institution": "Uffizi, Florence (via Wikimedia Commons)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medusa-Caravaggio_(Uffizi).jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Medusa-Caravaggio_%28Uffizi%29.jpg/1920px-Medusa-Caravaggio_%28Uffizi%29.jpg",
+    "license": "PD",
+    "chapter": "aegis",
+    "nudity": "none",
+    "gore": "owner-approved",
+    "alt": "Medusa's severed head painted on a round shield, mouth open, snakes for hair",
+    "edits": [
+      "shield cut from the background"
+    ],
+    "outputs": [
+      "caravaggio-900.webp",
+      "caravaggio-1800.webp"
+    ]
+  },
+  {
+    "id": "vedder",
+    "title": "Minerva (mosaic)",
+    "artist": "Elihu Vedder",
+    "date": "1896",
+    "institution": "Library of Congress, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosaic_of_Minerva_by_Elihu_Vedder_above_staircase_to_Main_Reading_Room_observation_area,_second_floor_of_the_Great_Hall,_Library_of_Congress.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mosaic_of_Minerva_by_Elihu_Vedder_above_staircase_to_Main_Reading_Room_observation_area%2C_second_floor_of_the_Great_Hall%2C_Library_of_Congress.jpg/3840px-Mosaic_of_Minerva_by_Elihu_Vedder_above_staircase_to_Main_Reading_Room_observation_area%2C_second_floor_of_the_Great_Hall%2C_Library_of_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0",
+    "chapter": "finale",
+    "nudity": "covered",
+    "gore": "classical",
+    "edits": [
+      "cropped to the arch",
+      "covered the bare chest of the small figure on the helmet with a fig leaf"
+    ],
+    "outputs": [
+      "vedder-900.webp",
+      "vedder-1600.webp",
+      "vedder-2400.webp"
+    ],
+    "alt": "Mosaic of Minerva with spear, aegis, scroll and owl under a radiant sun"
+  },
+  {
+    "id": "figleaf",
+    "title": "Fig and leaf, from Pomona",
+    "artist": "Batty Langley",
+    "date": "1729",
+    "institution": "Via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fig_and_leaf_etching_from_Pomon_by_Batty_Langley,_1729.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Fig_and_leaf_etching_from_Pomon_by_Batty_Langley%2C_1729.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "PD",
+    "chapter": "opening",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "leaf cut from the plate and its gaps filled; used as a covering"
+    ],
+    "outputs": [
+      "figleaf-480.webp"
+    ],
+    "alt": "Botanical etching of a fig leaf"
+  },
+  {
+    "id": "sibyl",
+    "title": "Cumaean Sibyl, after Domenichino",
+    "artist": "Angelica Kauffman",
+    "date": "c. 1763",
+    "institution": "Via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angelica_Kauffman_-_Cumaean_Sibyl_after_Domenichino_(c.1763)FXD.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Angelica_Kauffman_-_Cumaean_Sibyl_after_Domenichino_%28c.1763%29FXD.jpg/3840px-Angelica_Kauffman_-_Cumaean_Sibyl_after_Domenichino_%28c.1763%29FXD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "PD",
+    "chapter": "tabulae",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "edge crop; figure cut-out layer"
+    ],
+    "outputs": [
+      "sibyl-cutout-800.webp",
+      "sibyl-cutout-1400.webp",
+      "sibyl-900.webp",
+      "sibyl-1500.webp"
+    ],
+    "alt": "Painting of the Cumaean Sibyl in a turban holding an unrolled scroll"
+  },
+  {
+    "id": "campus",
+    "title": "Frontispiece of Il Campo Marzio dell’Antica Roma",
+    "artist": "Giovanni Battista Piranesi",
+    "date": "1762",
+    "institution": "Cooper Hewitt, Smithsonian Design Museum",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Book,_Frontispiece,_with_Dedication_to_Robert_Adam,_in_Il_Campo_Marzio_dell%27Antica_Roma,_1762_(CH_18407291).jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Book%2C_Frontispiece%2C_with_Dedication_to_Robert_Adam%2C_in_Il_Campo_Marzio_dell%27Antica_Roma%2C_1762_%28CH_18407291%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "PD",
+    "chapter": "tabulae",
+    "nudity": "covered",
+    "gore": "none",
+    "edits": [
+      "covered two small carved figures with a fig leaf",
+      "cropped, toned bronze"
+    ],
+    "outputs": [
+      "campus-700.webp",
+      "campus-1200.webp"
+    ],
+    "alt": "Etched inscription on a broken stone slab"
+  },
+  {
+    "id": "owl",
+    "title": "Resting Owl",
+    "artist": "Cornelis Bloemaert, after Hendrick Bloemaert",
+    "date": "c. 1625",
+    "institution": "Rijksmuseum",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rustende_uil,_RP-P-BI-1419.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Rustende_uil%2C_RP-P-BI-1419.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "cursus",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "owl and perch cut out from the plate, toned"
+    ],
+    "outputs": [
+      "owl-600.webp",
+      "owl-1000.webp"
+    ],
+    "alt": "Engraving of an owl on a perch"
+  },
+  {
+    "id": "cicero",
+    "title": "Cicero Denounces Catiline",
+    "artist": "Cesare Maccari",
+    "date": "c. 1889",
+    "institution": "Palazzo Madama, Rome",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari_-_4.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "PD",
+    "chapter": "cursus",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "resized"
+    ],
+    "outputs": [
+      "cicero-900.webp",
+      "cicero-1600.webp"
+    ],
+    "alt": "Cicero speaking before the Roman Senate while Catiline sits alone"
+  },
+  {
+    "id": "panini",
+    "title": "Interior of the Pantheon, Rome",
+    "artist": "Giovanni Paolo Panini",
+    "date": "c. 1734",
+    "institution": "National Gallery of Art, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini,_Interior_of_the_Pantheon,_Rome,_c._1734,_NGA_165.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Giovanni_Paolo_Panini%2C_Interior_of_the_Pantheon%2C_Rome%2C_c._1734%2C_NGA_165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "tabularium",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "resized"
+    ],
+    "outputs": [
+      "panini-900.webp",
+      "panini-1600.webp"
+    ],
+    "alt": "Painting of the Pantheon’s coffered dome and open oculus"
+  },
+  {
+    "id": "triumph1",
+    "title": "The Triumph of Julius Caesar, canvases 1 and 2",
+    "artist": "Andrea Andreani, after Andrea Mantegna",
+    "date": "1599",
+    "institution": "National Gallery of Art, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrea_Andreani_after_Andrea_Mantegna,_The_Triumph_of_Julius_Caesar_(no.1_and_2_plus_2_columns),_1599,_NGA_8692.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Andrea_Andreani_after_Andrea_Mantegna%2C_The_Triumph_of_Julius_Caesar_%28no.1_and_2_plus_2_columns%29%2C_1599%2C_NGA_8692.jpg/3840px-Andrea_Andreani_after_Andrea_Mantegna%2C_The_Triumph_of_Julius_Caesar_%28no.1_and_2_plus_2_columns%29%2C_1599%2C_NGA_8692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0",
+    "chapter": "cursus",
+    "nudity": "covered",
+    "gore": "none",
+    "edits": [
+      "covered two small statuettes on the standards and a tiny statue on the model building with fig leaves",
+      "split into canvases 1 and 2"
+    ],
+    "outputs": [
+      "triumph-1-900.webp",
+      "triumph-1-1300.webp",
+      "triumph-2-900.webp",
+      "triumph-2-1300.webp"
+    ],
+    "alt": "Woodcut procession of trumpeters and standard bearers"
+  },
+  {
+    "id": "triumph2",
+    "title": "The Triumph of Julius Caesar, canvas 4",
+    "artist": "Andrea Andreani, after Andrea Mantegna",
+    "date": "1599",
+    "institution": "National Gallery of Art, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrea_Andreani_after_Andrea_Mantegna,_The_Triumph_of_Julius_Caesar_(no.3_and_4_plus_2_columns),_1599,_NGA_8693.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Andrea_Andreani_after_Andrea_Mantegna%2C_The_Triumph_of_Julius_Caesar_%28no.3_and_4_plus_2_columns%29%2C_1599%2C_NGA_8693.jpg/3840px-Andrea_Andreani_after_Andrea_Mantegna%2C_The_Triumph_of_Julius_Caesar_%28no.3_and_4_plus_2_columns%29%2C_1599%2C_NGA_8693.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0",
+    "chapter": "cursus",
+    "nudity": "covered",
+    "gore": "none",
+    "edits": [
+      "covered a bare statuette on a standard with fig leaves",
+      "cropped to canvas 4 only"
+    ],
+    "outputs": [
+      "triumph-4-900.webp",
+      "triumph-4-1300.webp"
+    ],
+    "alt": "Woodcut procession bearing trophies and vessels"
+  },
+  {
+    "id": "triumph3",
+    "title": "The Triumph of Julius Caesar, canvas 6",
+    "artist": "Andrea Andreani, after Andrea Mantegna",
+    "date": "1599",
+    "institution": "National Gallery of Art, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrea_Andreani_after_Andrea_Mantegna,_The_Triumph_of_Julius_Caesar_(no.5_and_6_plus_2_columns),_1599,_NGA_8694.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Andrea_Andreani_after_Andrea_Mantegna%2C_The_Triumph_of_Julius_Caesar_%28no.5_and_6_plus_2_columns%29%2C_1599%2C_NGA_8694.jpg/3840px-Andrea_Andreani_after_Andrea_Mantegna%2C_The_Triumph_of_Julius_Caesar_%28no.5_and_6_plus_2_columns%29%2C_1599%2C_NGA_8694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0",
+    "chapter": "cursus",
+    "nudity": "covered",
+    "gore": "none",
+    "edits": [
+      "covered a small statuette on a standard and a figure on a vessel with fig leaves",
+      "cropped to canvas 6"
+    ],
+    "outputs": [
+      "triumph-6-900.webp",
+      "triumph-6-1300.webp"
+    ],
+    "alt": "Woodcut procession with elephants and bearers"
+  },
+  {
+    "id": "triumph4",
+    "title": "The Triumph of Julius Caesar, canvas 8",
+    "artist": "Andrea Andreani, after Andrea Mantegna",
+    "date": "1599",
+    "institution": "National Gallery of Art, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrea_Andreani_after_Andrea_Mantegna,_The_Triumph_of_Julius_Caesar_(no.7_and_8_plus_2_columns),_1599,_NGA_8695.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Andrea_Andreani_after_Andrea_Mantegna%2C_The_Triumph_of_Julius_Caesar_%28no.7_and_8_plus_2_columns%29%2C_1599%2C_NGA_8695.jpg/3840px-Andrea_Andreani_after_Andrea_Mantegna%2C_The_Triumph_of_Julius_Caesar_%28no.7_and_8_plus_2_columns%29%2C_1599%2C_NGA_8695.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0",
+    "chapter": "cursus",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "cropped to canvas 8 only"
+    ],
+    "outputs": [
+      "triumph-8-900.webp",
+      "triumph-8-1300.webp"
+    ],
+    "alt": "Woodcut procession of captives, senators and soldiers"
+  },
+  {
+    "id": "triumph5",
+    "title": "The Triumph of Julius Caesar, canvas 9 (detail)",
+    "artist": "Andrea Andreani, after Andrea Mantegna",
+    "date": "1599",
+    "institution": "National Gallery of Art, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrea_Andreani_after_Andrea_Mantegna,_The_Triumph_of_Julius_Caesar_(no.9_plus_2_columns),_1599,_NGA_8696.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Andrea_Andreani_after_Andrea_Mantegna%2C_The_Triumph_of_Julius_Caesar_%28no.9_plus_2_columns%29%2C_1599%2C_NGA_8696.jpg/3840px-Andrea_Andreani_after_Andrea_Mantegna%2C_The_Triumph_of_Julius_Caesar_%28no.9_plus_2_columns%29%2C_1599%2C_NGA_8696.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0",
+    "chapter": "cursus",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "cropped to the figures of Caesar and Victory"
+    ],
+    "outputs": [
+      "triumph-caesar-800.webp",
+      "triumph-caesar-1382.webp"
+    ],
+    "alt": "Woodcut of Caesar in his triumphal chariot"
+  },
+  {
+    "id": "clio",
+    "title": "Clio, from the E-Series “Tarocchi”",
+    "artist": "Master of the E-Series Tarocchi",
+    "date": "c. 1465",
+    "institution": "Cleveland Museum of Art",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Master_of_the_E-Series_Tarocchi_-_Clio_(history)_(from_the_Tarocchi_series_D-_Apollo_and_the_Muses,_19)_-_1924.432.19_-_Cleveland_Museum_of_Art.tif",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Master_of_the_E-Series_Tarocchi_-_Clio_%28history%29_%28from_the_Tarocchi_series_D-_Apollo_and_the_Muses%2C_19%29_-_1924.432.19_-_Cleveland_Museum_of_Art.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "concilium",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "cropped and toned"
+    ],
+    "outputs": [
+      "clio-420.webp",
+      "clio-840.webp"
+    ],
+    "alt": "Engraved card of the Muse Clio standing on a swan"
+  },
+  {
+    "id": "arithmetic",
+    "title": "Arithmetic, from the E-Series “Tarocchi”",
+    "artist": "Master of the E-Series Tarocchi",
+    "date": "c. 1465",
+    "institution": "Cleveland Museum of Art",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Master_of_the_E-Series_Tarocchi_-_Arithmetic_(from_the_Tarocchi,_series_C-_Liberal_Arts,_25)_-_1924.432.25_-_Cleveland_Museum_of_Art.tif",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Master_of_the_E-Series_Tarocchi_-_Arithmetic_%28from_the_Tarocchi%2C_series_C-_Liberal_Arts%2C_25%29_-_1924.432.25_-_Cleveland_Museum_of_Art.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "concilium",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "cropped and toned"
+    ],
+    "outputs": [
+      "arithmetic-420.webp",
+      "arithmetic-840.webp"
+    ],
+    "alt": "Engraved card of Arithmetic as a robed woman"
+  },
+  {
+    "id": "philosophy",
+    "title": "Philosophy, from the E-Series “Tarocchi”",
+    "artist": "Master of the E-Series Tarocchi",
+    "date": "c. 1465",
+    "institution": "Cleveland Museum of Art",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Master_of_the_E-Series_Tarocchi_-_Philosophy_(from_the_Tarocchi,_series_C-_Liberal_Arts,_28)_-_1924.432.28_-_Cleveland_Museum_of_Art.tif",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Master_of_the_E-Series_Tarocchi_-_Philosophy_%28from_the_Tarocchi%2C_series_C-_Liberal_Arts%2C_28%29_-_1924.432.28_-_Cleveland_Museum_of_Art.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "concilium",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "cropped and toned"
+    ],
+    "outputs": [
+      "philosophy-420.webp",
+      "philosophy-840.webp"
+    ],
+    "alt": "Engraved card of Philosophy holding a spear and shield"
+  },
+  {
+    "id": "logic",
+    "title": "Loica (Logic), from the E-Series “Tarocchi”",
+    "artist": "Master of the E-Series Tarocchi",
+    "date": "c. 1465",
+    "institution": "National Gallery of Art, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Master_of_the_E-Series_Tarocchi,_Loica_(Logic),_c._1465,_NGA_12033.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Master_of_the_E-Series_Tarocchi%2C_Loica_%28Logic%29%2C_c._1465%2C_NGA_12033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "concilium",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "cropped and toned"
+    ],
+    "outputs": [
+      "logic-420.webp",
+      "logic-840.webp"
+    ],
+    "alt": "Engraved card of Logic holding a veiled creature"
+  },
+  {
+    "id": "dioscuri",
+    "title": "Statues of the Dioscuri with their horses, from the series Sculptures from Antiquity",
+    "artist": "Unknown engraver",
+    "date": "1538 (museum record)",
+    "institution": "Rijksmuseum",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sculpturen_van_de_Dioscuren_met_paarden_Sculpturen_uit_de_oudheid_(serietitel),_RP-P-2016-671-64.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sculpturen_van_de_Dioscuren_met_paarden_Sculpturen_uit_de_oudheid_%28serietitel%29%2C_RP-P-2016-671-64.jpg/3840px-Sculpturen_van_de_Dioscuren_met_paarden_Sculpturen_uit_de_oudheid_%28serietitel%29%2C_RP-P-2016-671-64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0",
+    "chapter": "concilium",
+    "nudity": "covered",
+    "gore": "none",
+    "edits": [
+      "covered both statues with fig leaves",
+      "cropped, toned sepia"
+    ],
+    "outputs": [
+      "dioscuri-900.webp",
+      "dioscuri-1700.webp"
+    ],
+    "alt": "Engraving of the statues of Castor and Pollux leading their horses"
+  },
+  {
+    "id": "aureus",
+    "title": "Gold aureus of Vespasian, reverse",
+    "artist": "Roman",
+    "date": "1st century CE",
+    "institution": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_aureus_of_Vespasian_MET_SF9935154b.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Gold_aureus_of_Vespasian_MET_SF9935154b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "tributum",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "coin cut out from the background"
+    ],
+    "outputs": [
+      "aureus-500.webp",
+      "aureus-720.webp"
+    ],
+    "alt": "Roman gold coin with a seated figure"
+  },
+  {
+    "id": "denarius-roma",
+    "title": "Denarius of Cornelius Cethegus",
+    "artist": "Roman Republic",
+    "date": "115–114 BCE",
+    "institution": "Bibliothèque nationale de France",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornelius_Cethegus,_denarius,_115-114_BC,_RRC_288.png",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Cornelius_Cethegus%2C_denarius%2C_115-114_BC%2C_RRC_288.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "chapter": "tributum",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "obverse cut out"
+    ],
+    "outputs": [
+      "denarius-roma-500.webp",
+      "denarius-roma-900.webp"
+    ],
+    "alt": "Roman silver coin with the helmeted head of Roma"
+  },
+  {
+    "id": "garland",
+    "title": "Tablet with fruit garland and laurel wreath, from the series Friezes",
+    "artist": "Unknown engraver",
+    "date": "17th century",
+    "institution": "Rijksmuseum",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tablet,_fruitguirlande_en_lauwerkrans_Friezen_(serietitel),_RP-P-1951-195L.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Tablet%2C_fruitguirlande_en_lauwerkrans_Friezen_%28serietitel%29%2C_RP-P-1951-195L.jpg/3840px-Tablet%2C_fruitguirlande_en_lauwerkrans_Friezen_%28serietitel%29%2C_RP-P-1951-195L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "license": "CC0",
+    "chapter": "opening",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "cropped, toned silver"
+    ],
+    "outputs": [
+      "garland-900.webp",
+      "garland-1800.webp"
+    ],
+    "alt": "Engraved garland of fruit and laurel"
+  },
+  {
+    "id": "drawbridge",
+    "title": "The Drawbridge, from Imaginary Prisons",
+    "artist": "Giovanni Battista Piranesi",
+    "date": "1749–61",
+    "institution": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Drawbridge,_from_Carceri_d%27invenzione_(Imaginary_Prisons)_MET_DP828200.jpg",
+    "fileUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The_Drawbridge%2C_from_Carceri_d%27invenzione_%28Imaginary_Prisons%29_MET_DP828200.jpg/1920px-The_Drawbridge%2C_from_Carceri_d%27invenzione_%28Imaginary_Prisons%29_MET_DP828200.jpg",
+    "license": "CC0",
+    "chapter": "tabularium",
+    "nudity": "none",
+    "gore": "none",
+    "edits": [
+      "cropped, toned sepia"
+    ],
+    "outputs": [
+      "drawbridge-900.webp",
+      "drawbridge-1700.webp"
+    ],
+    "alt": "Etching of bridges and stairs in an immense vault"
+  }
+]

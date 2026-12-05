@@ -1,0 +1,13 @@
+@font-face { font-family: Cinzel; font-weight: 400; font-display: swap; src: url(../assets/fonts/cinzel-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Cinzel; font-weight: 600; font-display: swap; src: url(../assets/fonts/cinzel-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: Cinzel; font-weight: 700; font-display: swap; src: url(../assets/fonts/cinzel-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: Garamond; font-weight: 400; font-display: swap; src: url(../assets/fonts/eb-garamond-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Garamond; font-weight: 400; font-style: italic; font-display: swap; src: url(../assets/fonts/eb-garamond-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: Garamond; font-weight: 600; font-display: swap; src: url(../assets/fonts/eb-garamond-latin-600-normal.woff2) format("woff2"); }
+
+:root {
+  --ink: #0b0a09; --paper: #e9ddc4; --silver: #cfcbc2; --bronze: #b98250; --gold: #c9a24a; --rubric: #cf6f5c; --sky: #8fb4cc;
+  --display: Cinzel, "Trajan Pro", Georgia, serif;
+  --text: Garamond, "EB Garamond", Garamond, Georgia, serif;
+  --step: clamp(1.05rem, 0.35vw + 0.95rem, 1.3rem);
+}

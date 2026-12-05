@@ -1,0 +1,26 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0.045,
+   0.035,
+   0.955,
+   0.88
+  ]
+ },
+ {
+  "op": "tone",
+  "preset": "silver",
+  "black": 0.04,
+  "white": 0.93
+ },
+ {
+  "op": "export",
+  "name": "pantheon",
+  "widths": [
+   1000,
+   2200
+  ],
+  "quality": 82
+ }
+]

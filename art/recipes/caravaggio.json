@@ -1,0 +1,22 @@
+[
+ {
+  "op": "mask",
+  "shape": "ellipse",
+  "box": [
+   0.019,
+   0.0165,
+   0.9795,
+   0.981
+  ],
+  "feather": 0.0015
+ },
+ {
+  "op": "export",
+  "name": "caravaggio",
+  "widths": [
+   900,
+   1800
+  ],
+  "quality": 82
+ }
+]

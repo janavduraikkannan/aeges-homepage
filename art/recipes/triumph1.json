@@ -1,0 +1,82 @@
+[
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.1912,
+  "y": 0.15,
+  "scale": 0.017,
+  "rotate": 15,
+  "flip": false,
+  "tone": {
+   "preset": "sepia",
+   "white": 1.0
+  }
+ },
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.2436,
+  "y": 0.124,
+  "scale": 0.017,
+  "rotate": -20,
+  "flip": false,
+  "tone": {
+   "preset": "sepia",
+   "white": 1.0
+  }
+ },
+ {
+  "op": "branch",
+  "ops": [
+   {
+    "op": "crop",
+    "box": [
+     0.022,
+     0.015,
+     0.497,
+     0.985
+    ]
+   },
+   {
+    "op": "export",
+    "name": "triumph-1",
+    "widths": [
+     900,
+     1300
+    ],
+    "quality": 70
+   }
+  ]
+ },
+ {
+  "op": "crop",
+  "box": [
+   0.501,
+   0.015,
+   0.985,
+   0.985
+  ]
+ },
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.44,
+  "y": 0.323,
+  "scale": 0.019,
+  "rotate": 0,
+  "flip": false,
+  "tone": {
+   "preset": "sepia",
+   "white": 1.0
+  }
+ },
+ {
+  "op": "export",
+  "name": "triumph-2",
+  "widths": [
+   900,
+   1300
+  ],
+  "quality": 70
+ }
+]

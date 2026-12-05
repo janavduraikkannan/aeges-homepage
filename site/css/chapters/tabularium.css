@@ -1,0 +1,17 @@
+#tabularium .stage { isolation: isolate; justify-items: start; }
+.hall { position: absolute; z-index: -1; inset: 0; overflow: hidden; }
+.hall img { position: absolute; max-width: none; }
+.hall .dome { inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; filter: saturate(1.3) brightness(1.05); }
+.hall .wing { top: 0; width: 24%; height: 100%; object-fit: cover; filter: sepia(0.5) brightness(0.7) contrast(1.2); }
+.hall .wing.left { left: 0; mask: linear-gradient(90deg, #000 40%, transparent); }
+.hall .wing.right { right: 0; mask: linear-gradient(270deg, #000 40%, transparent); }
+.hall .portal { inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+.hall::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(11 10 9 / 0.45), transparent 55%), linear-gradient(transparent 70%, rgb(11 10 9 / 0.6)); }
+#tabularium .head { padding: 1.2rem 1.4rem; background: rgb(11 10 9 / 0.86); border: 1px solid var(--accent); max-width: 42rem; display: grid; gap: 0.6rem; }
+.archive { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); width: min(100%, 52rem); }
+.archive .plate p { font-size: 0.93em; line-height: 1.38; }
+@media (max-width: 819.98px) { .hall .wing { display: none; } #tabularium .stage { background: var(--ink); } }
+@media (min-width: 1100px) and (min-height: 620px) {
+  html[data-mode="full"] #tabularium .stage { min-height: 100svh; align-content: center; gap: clamp(0.8rem, 2.4svh, 1.5rem); padding-block: clamp(4.6rem, 9svh, 6rem) 1.4rem; }
+  html[data-mode="full"] .archive { grid-template-columns: 1fr 1fr; }
+}

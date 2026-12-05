@@ -1,0 +1,23 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0,
+   0,
+   0.5,
+   1
+  ]
+ },
+ {
+  "op": "cutout"
+ },
+ {
+  "op": "export",
+  "name": "denarius-roma",
+  "widths": [
+   500,
+   900
+  ],
+  "quality": 82
+ }
+]

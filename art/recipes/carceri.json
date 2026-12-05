@@ -1,0 +1,26 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0.06,
+   0.05,
+   0.94,
+   0.95
+  ]
+ },
+ {
+  "op": "tone",
+  "preset": "sepia",
+  "black": 0.05,
+  "white": 0.9
+ },
+ {
+  "op": "export",
+  "name": "carceri",
+  "widths": [
+   900,
+   1700
+  ],
+  "quality": 82
+ }
+]

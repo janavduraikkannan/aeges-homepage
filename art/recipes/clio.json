@@ -1,0 +1,26 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0.2,
+   0.093,
+   0.822,
+   0.915
+  ]
+ },
+ {
+  "op": "tone",
+  "preset": "silver",
+  "black": 0.12,
+  "white": 0.9
+ },
+ {
+  "op": "export",
+  "name": "clio",
+  "widths": [
+   420,
+   840
+  ],
+  "quality": 82
+ }
+]

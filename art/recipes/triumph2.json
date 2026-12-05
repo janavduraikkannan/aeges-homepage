@@ -1,0 +1,46 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0.501,
+   0.015,
+   0.985,
+   0.985
+  ]
+ },
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.307,
+  "y": 0.209,
+  "scale": 0.025,
+  "rotate": 25,
+  "flip": false,
+  "tone": {
+   "preset": "sepia",
+   "white": 1.0
+  }
+ },
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.317,
+  "y": 0.231,
+  "scale": 0.026,
+  "rotate": -15,
+  "flip": true,
+  "tone": {
+   "preset": "sepia",
+   "white": 1.0
+  }
+ },
+ {
+  "op": "export",
+  "name": "triumph-4",
+  "widths": [
+   900,
+   1300
+  ],
+  "quality": 70
+ }
+]

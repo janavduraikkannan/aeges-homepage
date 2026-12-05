@@ -1,0 +1,38 @@
+[
+ {
+  "op": "cover",
+  "leaf": "figleaf",
+  "x": 0.217,
+  "y": 0.718,
+  "scale": 0.095,
+  "rotate": 5,
+  "flip": false,
+  "tone": {
+   "preset": "bronze",
+   "white": 0.9
+  }
+ },
+ {
+  "op": "crop",
+  "box": [
+   0.045,
+   0.035,
+   0.955,
+   0.965
+  ]
+ },
+ {
+  "op": "tone",
+  "preset": "bronze",
+  "white": 0.95
+ },
+ {
+  "op": "export",
+  "name": "campus",
+  "widths": [
+   700,
+   1200
+  ],
+  "quality": 82
+ }
+]

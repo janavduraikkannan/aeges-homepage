@@ -1,0 +1,26 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0.018,
+   0.012,
+   0.985,
+   0.99
+  ]
+ },
+ {
+  "op": "tone",
+  "preset": "silver",
+  "black": 0.12,
+  "white": 0.9
+ },
+ {
+  "op": "export",
+  "name": "logic",
+  "widths": [
+   420,
+   840
+  ],
+  "quality": 82
+ }
+]

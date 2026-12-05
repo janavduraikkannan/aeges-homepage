@@ -1,0 +1,52 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--ink); color: var(--paper); font: 400 var(--step)/1.45 var(--text); -webkit-text-size-adjust: 100%; }
+body { overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--gold); }
+ul, ol { list-style: none; }
+
+.chapter { --accent: var(--silver); position: relative; }
+.stage { position: relative; min-height: 100svh; display: grid; align-content: center; justify-items: start; gap: 1.4rem;
+  padding: clamp(5rem, 12vh, 8rem) clamp(1.25rem, 7vw, 9rem); overflow: clip; }
+#concilium { --accent: #a9cadf; }
+#tabulae { --accent: #dcab78; }
+#tributum { --accent: #e6c46f; }
+#finale { --accent: var(--gold); }
+#tabularium, #aegis { --accent: var(--rubric); }
+
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.08; text-wrap: balance; }
+h2 { font-size: clamp(2.1rem, 5.6vw, 4.8rem); text-transform: uppercase; letter-spacing: 0.04em; }
+h2 [lang="la"] { display: block; margin-top: 0.4rem; font-size: max(0.3em, 0.8rem); letter-spacing: 0.5em; font-weight: 400; color: var(--accent); }
+h3 { font-size: 1.12rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+.numeral { font-family: var(--display); letter-spacing: 0.4em; color: var(--accent); }
+.lede { max-width: 38ch; font-size: 1.28em; text-wrap: pretty; }
+.note { max-width: 60ch; font-size: 0.88em; color: var(--silver); }
+p { text-wrap: pretty; }
+
+.plates { display: grid; gap: 1rem; width: 100%; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.plate { padding: 1.1rem 1.2rem; background: rgb(11 10 9 / 0.84); border: 1px solid var(--accent); outline: 1px solid var(--accent); outline-offset: 3px; display: grid; gap: 0.45rem; align-content: start; }
+.figure { font-family: var(--display); font-size: 1.9rem; color: var(--paper); }
+
+.mark { filter: invert(91%) sepia(12%) saturate(520%) hue-rotate(354deg); }
+#opening .stage, #finale .stage { justify-items: center; text-align: center; }
+.tagline { font-family: var(--display); font-size: clamp(1.1rem, 2.6vw, 2rem); letter-spacing: 0.12em; text-transform: uppercase; }
+
+.seal { font: 600 clamp(1.1rem, 2.4vw, 1.7rem)/1 var(--display); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); background: var(--gold); border: 0; border-radius: 1.4em; padding: 1.15em 1.9em; cursor: pointer; }
+
+blockquote { max-width: 44ch; }
+blockquote p { font-family: var(--display); letter-spacing: 0.04em; }
+cite { font-size: 0.86em; color: var(--silver); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+#cover, .cover-flat { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 30; pointer-events: none; visibility: hidden; }
+
+.head { display: grid; gap: 0.7rem; }
+/* Wide screens: every chapter after the first has to fit one screen to be held still. */
+@media (min-width: 1100px) and (min-height: 620px) {
+  html[data-mode="full"] .screen .head { gap: 0.4rem; }
+  html[data-mode="full"] .screen h2 { font-size: min(4rem, 4.6vw, 7.4svh); }
+  html[data-mode="full"] .screen h2 [lang="la"] { margin-top: 0.2rem; }
+  html[data-mode="full"] .screen .lede { font-size: min(1.14em, 2.7svh); line-height: 1.32; }
+  html[data-mode="full"] .screen .plate p { font-size: min(0.87em, 2.1svh); line-height: 1.34; }
+  html[data-mode="full"] .screen .note { font-size: min(0.84em, 2svh); line-height: 1.34; }
+}

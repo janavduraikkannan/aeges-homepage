@@ -1,0 +1,26 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0.152,
+   0.074,
+   0.802,
+   0.892
+  ]
+ },
+ {
+  "op": "tone",
+  "preset": "silver",
+  "black": 0.12,
+  "white": 0.9
+ },
+ {
+  "op": "export",
+  "name": "philosophy",
+  "widths": [
+   420,
+   840
+  ],
+  "quality": 82
+ }
+]

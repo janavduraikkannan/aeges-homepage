@@ -1,0 +1,18 @@
+#finale .stage { isolation: isolate; min-height: 100svh; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; justify-items: center; align-content: center; text-align: center; padding: 4.8rem clamp(1.25rem, 5vw, 6rem); background: radial-gradient(90% 90% at 28% 45%, #5d4a22, #1c1a24 55%, var(--ink)); }
+@media (min-width: 820px) { #finale .stage { padding-left: max(5.5rem, 6vw); } }
+#finale .sky { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+#finale .rays { left: calc(28% - 130vmax); top: calc(30% - 130vmax); background: repeating-conic-gradient(from 0deg, rgb(242 213 140 / 0.3) 0 0.4deg, transparent 0.4deg 2deg), repeating-conic-gradient(from 3deg, rgb(143 180 204 / 0.14) 0 5deg, transparent 5deg 15deg); }
+.minerva { --h: min(86svh, 100svh - 7rem, 76vw); filter: drop-shadow(0 30px 50px rgb(0 0 0 / 0.65)); }
+.minerva img { height: var(--h); width: auto; aspect-ratio: 900 / 1537; }
+.close { display: grid; justify-items: center; gap: clamp(0.9rem, 2.8svh, 1.8rem); min-width: 0; }
+.close .wordmark { width: min(26rem, 100%, 56svh); }
+#finale h2 { font-size: clamp(1.7rem, 3.6vw, 3.1rem); }
+.credits { padding: 4rem clamp(1.25rem, 7vw, 9rem) 7rem; border-top: 1px solid rgb(201 162 74 / 0.5); display: grid; gap: 1.4rem; }
+@media (min-width: 820px) { .credits { padding-left: max(14rem, 9vw); } }
+.credits ul { display: grid; gap: 0.9rem 2rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); font-size: 0.86em; line-height: 1.38; color: var(--silver); }
+@media (max-width: 819.98px) {
+  #finale .stage { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; }
+  .close { order: -1; }
+  .minerva { --h: min(70svh, 140vw); }
+  #finale .rays { left: calc(50% - 130vmax); top: calc(20% - 130vmax); }
+}

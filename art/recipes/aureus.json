@@ -1,0 +1,28 @@
+[
+ {
+  "op": "crop",
+  "box": [
+   0.28,
+   0.26,
+   0.72,
+   0.74
+  ]
+ },
+ {
+  "op": "cutout"
+ },
+ {
+  "op": "tone",
+  "preset": "color",
+  "black": 0.02
+ },
+ {
+  "op": "export",
+  "name": "aureus",
+  "widths": [
+   500,
+   720
+  ],
+  "quality": 82
+ }
+]

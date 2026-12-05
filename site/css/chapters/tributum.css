@@ -1,0 +1,29 @@
+#tributum .stage { isolation: isolate; justify-items: center; text-align: center; background: radial-gradient(90% 80% at 50% 45%, #5a4312, #1d1507 55%, var(--ink)); }
+#tributum .head { justify-items: center; }
+.hoard { position: absolute; z-index: -1; inset: 0; overflow: hidden; }
+.coin { position: absolute; width: var(--w); left: var(--x); top: var(--y); opacity: var(--o); filter: drop-shadow(0 14px 18px rgb(0 0 0 / 0.6)); }
+.coin img { width: 100%; }
+.k1 { --w: 7rem; --x: 8%; --y: 74%; --o: 0.55; } .k2 { --w: 12rem; --x: -4%; --y: 34%; --o: 0.3; } .k3 { --w: 5rem; --x: 21%; --y: 8%; --o: 0.5; } .k4 { --w: 4rem; --x: 37%; --y: 91%; --o: 0.45; }
+.k5 { --w: 6rem; --x: 74%; --y: 6%; --o: 0.45; } .k6 { --w: 15rem; --x: 90%; --y: 52%; --o: 0.26; } .k7 { --w: 3.5rem; --x: 66%; --y: 88%; --o: 0.6; } .k8 { --w: 8rem; --x: 94%; --y: 16%; --o: 0.35; }
+.weighing { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; align-items: end; justify-items: center; width: 100%; }
+.pan { position: relative; z-index: 1; width: min(100%, 13rem); }
+.pan img { width: 100%; filter: drop-shadow(0 16px 20px rgb(0 0 0 / 0.65)); }
+.price { position: relative; z-index: 1; grid-column: 1 / -1; grid-row: 2; max-width: 34ch; justify-self: center; }
+.price .figure { display: block; white-space: nowrap; font-size: clamp(2.3rem, 11vw, 5rem); line-height: 1.05; color: #f2d58c; }
+.beam { display: none; }
+.beam path { fill: none; stroke: var(--gold); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.beam circle { fill: var(--gold); }
+.tribute { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); width: min(100%, 66rem); text-align: left; }
+.tribute .plate p { font-size: 0.93em; line-height: 1.38; }
+.caesar { width: min(100%, 22rem); border: 1px solid var(--gold); padding: 6px; background: var(--ink); }
+.caesar img { width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 1100px) and (min-height: 620px) {
+  html[data-mode="full"] #tributum .stage { min-height: 100svh; align-content: center; gap: clamp(0.7rem, 2.2svh, 1.4rem); padding-block: clamp(4.6rem, 9svh, 6rem) 1.4rem; padding-right: max(14rem, 9vw); }
+  html[data-mode="full"] .weighing { grid-template-columns: minmax(0, 1fr) minmax(0, 2.8fr) minmax(0, 1fr); width: min(100%, 66rem); align-items: center; }
+  html[data-mode="full"] .pan { width: min(100%, 21svh); grid-row: 1; }
+  html[data-mode="full"] .price { grid-column: 2; grid-row: 1; }
+  html[data-mode="full"] .price .figure { font-size: min(4.2rem, 5vw, 10svh); }
+  html[data-mode="full"] .tribute { grid-template-columns: repeat(3, minmax(0, 1fr)); width: min(100%, 66rem); }
+  html[data-mode="full"] .beam { display: block; position: absolute; z-index: 0; inset: -1.6rem 0 -1.2rem; width: 100%; height: calc(100% + 2.8rem); opacity: 0.4; mask: linear-gradient(90deg, #000 28%, transparent 30% 70%, #000 72%); }
+  html[data-mode="full"] .caesar { position: absolute; right: 1.4rem; top: 50%; translate: 0 -50%; width: min(13rem, 14vw); aspect-ratio: 800 / 860; }
+}

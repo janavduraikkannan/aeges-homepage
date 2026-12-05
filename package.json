@@ -1,0 +1,19 @@
+{
+  "name": "aeges-homepage",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test 'tests/unit/*.test.mjs'",
+    "e2e": "playwright test",
+    "start": "python3 -I -m http.server 4173 --bind 127.0.0.1 --directory site",
+    "vendor": "node tools/vendor.mjs",
+    "credits": "node tools/credits.mjs",
+    "icons": "node tools/icons.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/eb-garamond": "^5.3.0",
+    "@playwright/test": "1.65.2",
+    "gsap": "3.15.1"
+  }
+}

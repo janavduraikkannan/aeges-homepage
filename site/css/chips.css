@@ -1,0 +1,47 @@
+.chip { position: fixed; z-index: 40; display: flex; align-items: center; min-height: 2.75rem; min-width: 2.75rem; padding: 0.55rem 0.95rem;
+  font: 600 0.8rem/1 var(--display); letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; white-space: nowrap;
+  color: var(--paper); background: rgb(24 20 16 / 0.92); border: 0; border-radius: 18px; cursor: pointer; transition: background-color 160ms ease-out, color 160ms ease-out; }
+.chip:focus-visible, .seal:focus-visible { outline: 2px solid var(--gold); outline-offset: -5px; }
+.chip[aria-current] { background: var(--paper); color: var(--ink); }
+.chip[aria-current]:focus-visible { outline-color: var(--ink); }
+@media (hover: hover) {
+  .chip:not([aria-current], .signin):hover { background: #3a2f20; }
+  .chip.signin:hover { background: #ddb95f; }
+}
+
+.chip.home { top: max(0.9rem, env(safe-area-inset-top)); left: 0.9rem; justify-content: center; width: 3.4rem; height: 3.4rem; padding: 0.5rem; }
+.chip.home img { width: 2.3rem; transform: translateX(3.6%); }
+.chip.home[aria-current] img { filter: none; }
+.chip.signin { top: max(0.9rem, env(safe-area-inset-top)); right: 0.9rem; background: var(--gold); color: var(--ink); }
+.chip.signin:focus-visible, .seal:focus-visible { outline-color: var(--ink); }
+
+/* Centred, but never up into the owl; on a short screen the six close ranks. */
+.chip.mark-chip { --gap: min(3.5rem, (100svh - 5.4rem) / 6); height: min(2.9rem, var(--gap) - 0.25rem); min-height: 0; padding-block: 0; left: 0.9rem; top: calc(max(4.8rem, 50% - 10.4rem) + var(--i) * var(--gap)); }
+.chip .num { min-width: 1.6em; text-align: center; letter-spacing: 0.06em; }
+.chip .name { display: inline-block; max-width: 0; opacity: 0; overflow: hidden; transition: max-width 220ms ease-out, opacity 160ms ease-out; }
+.chip[aria-current] .name, .chip:focus-visible .name { max-width: 12em; opacity: 1; padding-left: 0.7em; }
+@media (hover: hover) { .chip:hover .name { max-width: 12em; opacity: 1; padding-left: 0.7em; } }
+
+@media (min-width: 820px) {
+  .chapter:not(#opening):not(#finale) .stage { padding-left: max(14rem, 9vw); }
+}
+@media (max-width: 819.98px) {
+  .chip.mark-chip { top: auto; bottom: max(0.6rem, env(safe-area-inset-bottom)); left: calc(50% - 10.5rem + var(--i) * 3.55rem); width: 3.25rem; min-width: 0; justify-content: center; padding-inline: 0; }
+  .chip .name { position: absolute; width: 1px; padding: 0 !important; clip-path: inset(50%); }
+  .stage { padding-block: 5.5rem 5rem; }
+}
+@media (max-width: 374px) {
+  .chip.mark-chip { left: calc(50% - 9.2rem + var(--i) * 3.1rem); width: 2.85rem; }
+}
+
+.seal[data-striking], .chip.signin[data-striking] { animation: strike 700ms cubic-bezier(0.2, 0.9, 0.2, 1); }
+@keyframes strike { 0% { transform: scale(1); } 12% { transform: scale(0.9); filter: brightness(1.5); } 40% { transform: scale(1.04); } 100% { transform: scale(1); filter: none; } }
+.burst { position: fixed; z-index: 39; width: 26rem; height: 26rem; margin: -13rem; border-radius: 50%; pointer-events: none;
+  background: repeating-conic-gradient(var(--gold) 0 2deg, transparent 2deg 9deg);
+  mask: radial-gradient(closest-side, transparent 18%, #000 30%, transparent 100%); animation: burst 700ms cubic-bezier(0.1, 0.7, 0.2, 1) forwards; }
+@keyframes burst { from { transform: scale(0.15) rotate(0deg); opacity: 1; } to { transform: scale(1) rotate(14deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .seal[data-striking], .chip.signin[data-striking] { animation: none; filter: brightness(1.4); }
+  .burst { animation: fade 700ms forwards; transform: scale(0.6); }
+  @keyframes fade { from { opacity: 0.8; } to { opacity: 0; } }
+}
